@@ -47,19 +47,13 @@ The source dataset is hosted on Kaggle: [**League of Legends Match Interval Snap
 
 ### 3.1 Early Game Dominance Index (EGDI)
 
-The **EGDI** combines four standardized core economic and farming indicators into a bounded score $\text{EGDI} \in (0, 1)$:
+The **EGDI** combines four standardized core economic and farming indicators into a bounded score in $(0, 1)$:
 
-$$
-z_j = \frac{x_j - \mu_j^{\text{train}}}{\sigma_j^{\text{train}}}, \quad j \in \{\text{team\_gold\_diff}, \text{xp\_diff}, \text{ind\_gold\_diff}, \text{cs}\}
-$$
+$$z_j = \frac{x_j - \mu_j^{\text{train}}}{\sigma_j^{\text{train}}}, \quad j \in \{\mathrm{teamGoldDiff},\ \mathrm{xpDiff},\ \mathrm{indGoldDiff},\ \mathrm{cs}\}$$
 
-$$
-\text{EGDI}_{\text{raw}} = \sum_{j=1}^{4} w_j z_j, \qquad \mathbf{w} = [0.40, 0.25, 0.20, 0.15]^\top
-$$
+$$\mathrm{EGDI}_{\mathrm{raw}} = \sum_{j=1}^{4} w_j z_j, \qquad \mathbf{w} = [0.40,\ 0.25,\ 0.20,\ 0.15]^\top$$
 
-$$
-\text{EGDI} = \sigma(\text{EGDI}_{\text{raw}}) = \frac{1}{1 + e^{-\text{EGDI}_{\text{raw}}}}
-$$
+$$\mathrm{EGDI} = \sigma(\mathrm{EGDI}_{\mathrm{raw}}) = \frac{1}{1 + e^{-\mathrm{EGDI}_{\mathrm{raw}}}}$$
 
 ### 3.2 Univariate Statistical Profiling
 
