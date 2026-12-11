@@ -64,9 +64,7 @@ For every numeric predictor at $t = 15\text{ min}$, the statistical module (`src
 * **Cohen's** $d$ **Effect Size** with exact unequal-sample-size standard error:
   
 
-  $$
-  \text{SE}(d) = \sqrt{\frac{n_1 + n_2}{n_1 n_2} + \frac{d^2}{2(n_1 + n_2)}}
-  $$
+  $$\text{SE}(d) = \sqrt{\frac{n_1 + n_2}{n_1 n_2} + \frac{d^2}{2(n_1 + n_2)}}$$
 
 * **Point-Biserial Correlation (**$r_{pb}$**)** against the binary outcome `blue_win`.
 
